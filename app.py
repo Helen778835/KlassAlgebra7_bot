@@ -15,7 +15,7 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO)
 
 # Инициализация бота и диспетчера
-bot = Bot(token=os.getenv(8363480463:AAHpf7CUsWLYex2NEi2FzkqvKUrGo0EPTd4))
+bot = Bot(token=os.getenv('TELEGRAM_BOT_TOKEN'))
 storage = MemoryStorage()
 dp = Dispatcher(bot, storage=storage)
 
